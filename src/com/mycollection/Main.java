@@ -1,5 +1,5 @@
 /**
- *  Java program to store numbers in ArrayList..
+ *  Java program to store numbers in ArrayList.
  */
 
 package com.mycollection;
